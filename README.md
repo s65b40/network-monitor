@@ -170,6 +170,10 @@ Network Monitor 不会上传网络流量、系统指标或其他数据。所有�
 - 默认发布构建采用 ad-hoc 签名，未进行 Developer ID 签名和 Apple 公证。
 - 网络速率是所有活跃非回环接口的聚合值。
 
+## 致谢
+
+本工具在 OpenAI Codex 的帮助下开发完成。
+
 ## 许可证
 
 本项目采用 [MIT License](LICENSE)。

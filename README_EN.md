@@ -172,6 +172,10 @@ Network Monitor does not upload network traffic, system metrics, or other data. 
 - Default release builds use ad-hoc signing and are not Developer ID signed or notarized by Apple.
 - Network speed is aggregated across all active, non-loopback interfaces.
 
+## Acknowledgements
+
+This tool was developed with the assistance of OpenAI Codex.
+
 ## License
 
 This project is available under the [MIT License](LICENSE).
