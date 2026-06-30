@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+DerivedData/
+dist/
+Network Monitor.app/
+Resources/AppIcon.iconset/
+.DS_Store
+__MACOSX/
